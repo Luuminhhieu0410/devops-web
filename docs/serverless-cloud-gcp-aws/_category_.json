@@ -1,0 +1,8 @@
+{
+  "label": "Serverless Cloud (GCP ⇆ AWS)",
+  "position": 9,
+  "link": {
+    "type": "doc",
+    "id": "index"
+  }
+}
