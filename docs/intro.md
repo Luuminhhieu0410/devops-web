@@ -28,4 +28,6 @@ sidebar_label: "Trang chủ"
 [Monitoring](./monitoring.md)
 
 [Serverless Cloud (GCP ⇆ AWS)](./serverless-cloud-gcp-aws/index.md)
-> Author: [Tung LV](https://tunglv.site) and [Truong NN](https://ngoctruong.click)
+> Written by [Tung LV](https://tunglv.site) and [Truong NN](https://ngoctruong.click)
+>
+> Created by [HieuLM](/)
