@@ -75,7 +75,37 @@ const config = {
       },
       footer: {
         style: 'dark',
-        copyright: `Developer Knowledge Base · Built with Docusaurus.`,
+        links: [
+          {
+            title: 'Tài liệu',
+            items: [
+              {
+                label: 'Terraform',
+                to: 'https://devopsvn.tech/terraform-series/terraform',
+              },
+              {
+                label: 'AWS',
+                to: 'https://devopsvn.tech/aws-practice',
+              },
+              {
+                label: 'Kubernetes',
+                to: 'https://devopsvn.tech/kubernetes',
+              },
+              {
+                label: "GCP",
+                to:"https://docs.cloud.google.com/run/docs/write-functions"
+              }
+            ],
+          },
+        ],
+        copyright: `
+    <div style="text-align:center">
+      
+      <div style="margin-top:12px;font-size:0.9rem;opacity:0.7">
+        © ${new Date().getFullYear()} Developer Knowledge Base.
+      </div>
+    </div>
+  `,
       },
       prism: {
         theme: prismThemes.github,
